@@ -82,6 +82,7 @@ Cada entrega incluye arquitectura de comunicaciones, justificación técnica, ev
 - LABSIR: RobotStudio y robots ABB, con programación de turnos y protocolos de seguridad.
 - Software: Studio 5000, RSLinx, Factory I/O, RobotStudio, Node-RED, Python y las herramientas de comunicación de cada práctica.
 - Computador con Windows con capacidad para simulación y acceso a las licencias institucionales disponibles.
+- Cómo obtener cada programa de forma legal (licencias institucionales, versiones gratuitas y pruebas oficiales): [guía de software y licencias](https://github.com/Laboratorio-Automatizacion-UNAL/Servomecanismos/blob/main/guias-pac-y-servomecanismos/00-instalacion-software/01-software-y-licencias.md).
 - Los servicios externos (bots, asistentes, brokers) se usan solo cuando estén habilitados y sean adecuados para el entorno académico.
 
 ## Alineación con ABET (orientativa)
@@ -106,6 +107,10 @@ Cada entrega incluye arquitectura de comunicaciones, justificación técnica, ev
 - OASIS. [MQTT Version 5.0](https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html).
 - ABB Robotics. Documentación técnica de RobotStudio y del controlador ABB correspondiente.
 - Rockwell Automation. Documentación de Studio 5000, RSLinx y controladores Allen-Bradley.
+
+## Aviso legal
+
+Este repositorio no contiene ni enlaza instaladores, máquinas virtuales con software, archivos de licencia ni claves. Los nombres de productos y marcas citados pertenecen a sus respectivos titulares y se mencionan solo para identificar los productos.
 
 ## Estado del material
 
