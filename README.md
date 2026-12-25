@@ -112,6 +112,10 @@ Cada entrega incluye arquitectura de comunicaciones, justificación técnica, ev
 
 Este repositorio no contiene ni enlaza instaladores, máquinas virtuales con software, archivos de licencia ni claves. Los nombres de productos y marcas citados pertenecen a sus respectivos titulares y se mencionan solo para identificar los productos.
 
+## Créditos
+
+Diseño, creación y organización de este repositorio a partir del plan de estudios del curso del prof. Eduardo Barrera Gualdrón: **Jorge Nicolás Garzón Acevedo**, estudiante de Ingeniería Mecatrónica y Monitor Becario Asistente Docente de Servomecanismos ([jngarzona@unal.edu.co](mailto:jngarzona@unal.edu.co) · [LinkedIn](https://www.linkedin.com/in/nicolas-garz%C3%B3n-acevedo/)). También diseñó y desarrolló el [sitio web de LAB AUTO](https://laboratorio-automatizacion-unal.github.io) y su simulador de PLC.
+
 ## Estado del material
 
 > [!NOTE]
